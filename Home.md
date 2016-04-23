@@ -1,5 +1,9 @@
 Welcome to the clueRide-angular wiki!
 
+Here are the broad classes of users for the applications:
+
+![users-and-apps](https://github.com/jettmarks/clueRide-angular/blob/master/cluerideDocs/users-and-apps.png)
+
 Here are the dependencies amongst the modules found in this repo:
 
 ![moduleDependencies](https://github.com/jettmarks/clueRide-angular/blob/master/moduleDependencies.png)
