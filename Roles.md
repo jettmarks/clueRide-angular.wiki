@@ -1,1 +1,1 @@
-To get involved improving Clue Ride, there are a number of roles: 
+Clue Ride offers a number of roles for those wishing to get more involved:
