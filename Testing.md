@@ -1,4 +1,3 @@
-<<Diagram of the parts>>
 
 This is a rapidly evolving project and the testing likewise has evolved trying to keep up.
 
@@ -15,5 +14,7 @@ Can't forget Angular's recommendations for testing: (https://angular.io/guide/te
 
 Finally, I'm using a Gherkin-based tool called Behave (in Python) for end-to-end Behavior testing. This tool allows tying into Selenium's Web Driver for interacting with DOM models while providing a Domain-specific language for user-oriented testing.
 
+At some point, I'll explain what is on this diagram:
 
+![Ionic Front-end Testing options](https://raw.githubusercontent.com/jettmarks/clueRide-angular/master/cluerideDocs/ionic-front-end-testing-options.png)
 
